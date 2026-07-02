@@ -8,7 +8,12 @@
     "scheme": "testplatformversion",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/expo.icon",
+      "version": "3.0.0",
+      "bundleIdentifier": "com.keithkurak.testplatformversion",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -37,6 +42,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "9eaa9ca6-609d-4bc1-b985-39c5ba509a84"
+      }
+    },
+    "owner": "keith-kurak"
   }
 }
